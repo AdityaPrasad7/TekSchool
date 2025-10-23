@@ -15,19 +15,19 @@ interface Testimonial {
 const testimonials: Testimonial[] = [
   {
     quote:
-      "Kodr is a great institute with clear guidance and practical projects. It helped me build real skills and gain confidence in development.",
+      "TekSchool is a great institute with clear guidance and practical projects. It helped me build real skills and gain confidence in development.",
     name: "Sangita Rathi",
     image: img2,
   },
   {
     quote:
-      "Thanks to Kodr, I not only gained real, practical skills but also the confidence to kickstart my career in tech. The trainers are supportive, and the hands-on projects made all the difference.",
+      "Thanks to TekSchool, I not only gained real, practical skills but also the confidence to kickstart my career in tech. The trainers are supportive, and the hands-on projects made all the difference.",
     name: "Rahul Mehta",
     image: img1,
   },
   {
     quote:
-      "Kodr helped me bridge the gap between theory and real-world application. The project-based learning and constant mentor support truly accelerated my growth as a developer.",
+      "TekSchool helped me bridge the gap between theory and real-world application. The project-based learning and constant mentor support truly accelerated my growth as a developer.",
     name: "Bhanu Prakash",
     image: img3,
   },

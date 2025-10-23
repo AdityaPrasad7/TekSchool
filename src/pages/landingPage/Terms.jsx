@@ -12,19 +12,24 @@ const TermsAndConditionsPage = () => {
           <h1></h1>
         </div>
         <div className="terms-content">
-          <h1 className="fw-bold" style={{margin:"20px 10px 10px 0px",color:"#140342"}}>Terms & Conditions</h1>
+          <h1
+            className="fw-bold"
+            style={{ margin: "20px 10px 10px 0px", color: "#140342" }}
+          >
+            Terms & Conditions
+          </h1>
           <h2>1. Introduction</h2>
           <p>
-            Welcome to Kodr. By accessing and using our platform, you agree to
-            comply with and be bound by the following Terms and Conditions. If
-            you do not agree, please do not use our services.
+            Welcome to TekSchool. By accessing and using our platform, you agree
+            to comply with and be bound by the following Terms and Conditions.
+            If you do not agree, please do not use our services.
           </p>
 
           <h2>2. Services Provided</h2>
           <p>
-            Kodr offers technical educational courses, materials, and services
-            designed to enhance learning for both B2B and B2C clients. All
-            content is for educational purposes only.
+            TekSchool offers technical educational courses, materials, and
+            services designed to enhance learning for both B2B and B2C clients.
+            All content is for educational purposes only.
           </p>
 
           <h2>3. Eligibility</h2>
@@ -67,7 +72,7 @@ const TermsAndConditionsPage = () => {
           <ul>
             <li>
               All content, including videos, text, graphics, and other
-              materials, are the intellectual property of Kodr.
+              materials, are the intellectual property of TekSchool.
             </li>
             <li>
               Unauthorized reproduction, distribution, or use of our content is
@@ -104,7 +109,7 @@ const TermsAndConditionsPage = () => {
 
           <h2>11. Contact Us</h2>
           <p>
-            For questions about these Terms, contact us at support@kodr.tech
+            For questions about these Terms, contact us at support@Tekschool
           </p>
         </div>
 

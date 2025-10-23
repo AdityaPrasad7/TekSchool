@@ -32,7 +32,7 @@ export default function   AboutUsPage() {
           {/* breadcrumb start */}
           <BreadcrumbOne
             title="We’r top rated company"
-            subtitle="Kodr bridges academia and industry with AI labs, hands-on courses, and real-world tech training to empower future innovators. We make cutting-edge technology education accessible and impactful."
+            subtitle="TekSchool bridges academia and industry with AI labs, hands-on courses, and real-world tech training to empower future innovators. We make cutting-edge technology education accessible and impactful."
             page="About Us"
             bg_img="/assets/img/media/aboutUs.jpg"
             shape="/assets/images/shape/shape_25.svg"

@@ -8,9 +8,9 @@ const TextFeatureFive = () => {
       <div className="text-feature-five position-relative lg-mt-80 pb-50">
         <div className="container">
           <div className="title-one mb-20">
-            <h2>AI Kodr</h2>
+            <h2>AI TekSchool</h2>
             <p className="text-lg pt-5 lg-pt-10">
-              All about our AI Kodr program.
+              All about our AI TekSchool program.
             </p>
           </div>  
           <div className="bg-wrapper">
@@ -23,7 +23,7 @@ const TextFeatureFive = () => {
                     </h2>
                   </div>
                   <p className="text-lg text-dark mt-25 mb-35 lg-mb-30">
-                    Unlock the power of Artificial Intelligence with AI Kodr. Learn machine learning, deep learning, and AI-driven application development.
+                    Unlock the power of Artificial Intelligence with AI TekSchool. Learn machine learning, deep learning, and AI-driven application development.
                   </p>
                   <ul className="style-none">
                     <li>Understand AI fundamentals & neural networks</li>

@@ -145,7 +145,7 @@ function JavaPage() {
   return (
     <div className="bg-white">
       <Wrapper>
-        <SEOCom title="Java Full Stack Course in Bangalore | Kodr" />
+        <SEOCom title="Java Full Stack Course in Bangalore | TekSchool" />
 
         <div className="main-page-wrapper">
           <HeaderOne />
@@ -389,7 +389,7 @@ function JavaPage() {
                   {/* Left Column - Content */}
                   <div className="content-column">
                     <h2 className="section-title">
-                      Why Learn Java Full Stack at Kodr?
+                      Why Learn Java Full Stack at TekSchool?
                     </h2>
 
                     <div className="points-container">
@@ -428,7 +428,7 @@ function JavaPage() {
                 {/* First Card */}
                 <div className="benefit-card">
                   <div className="card-content">
-                    <h2 className="card-title">How we, at Kodr, help you?</h2>
+                    <h2 className="card-title">How we, at TekSchool, help you?</h2>
                     <p className="card-description">
                       Our Java Full Stack course bridges theory with practical
                       experience. Learn through live projects, interactive
@@ -441,7 +441,7 @@ function JavaPage() {
                   <div className="card-image">
                     <img
                       src={java4}
-                      alt="Kodr Learning Approach"
+                      alt="TekSchool Learning Approach"
                       className="benefit-img"
                     />
                   </div>

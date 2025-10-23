@@ -14,7 +14,7 @@ const BlockFeatureTwelve1 = () => {
           <div className="col-lg-11">
             <div className="title-one mb-40 lg-mb-20">
               <h2 className="color-deep">
-                Kodr at School:
+                TekSchool at School:
               </h2>
             </div>
           </div>
@@ -23,7 +23,7 @@ const BlockFeatureTwelve1 = () => {
             <div key="mission" className="col-lg-4 d-flex mt-40 md-mt-20">
               <div className="card-style-two bg-white vstack tran3s w-100">
                 <img src={mission} alt="icon" className="lazy-img icon2 me-auto"/>
-                <h4 className="fw-bold mt-50 mb-25">Kodr's Mission</h4>
+                <h4 className="fw-bold mt-50 mb-25">TekSchool's Mission</h4>
                 <p className="mb-20">
                   Early-Stage Coding Education for young learners at your school.
                 </p>
@@ -38,7 +38,7 @@ const BlockFeatureTwelve1 = () => {
                       <img src="/assets/images/icon/icon_97.svg" alt="icon" className="lazy-img" />
                     </div>
                     <blockquote>
-                      Kodr at School – Empowering Young Minds with Future-Ready Skills!
+                      TekSchool at School – Empowering Young Minds with Future-Ready Skills!
                     </blockquote>
                   </div>
                 </div>
@@ -72,7 +72,7 @@ const BlockFeatureTwelve1 = () => {
           <div key="vision" className="col-lg-4 d-flex mt-40 md-mt-20">
               <div className="card-style-two bg-white vstack tran3s w-100">
                 <img src={vision} alt="icon" className="lazy-img icon2 me-auto"/>
-                <h4 className="fw-bold mt-50 mb-25">Kodr's Vision</h4>
+                <h4 className="fw-bold mt-50 mb-25">TekSchool's Vision</h4>
                 <p className="mb-20">
                   Empowering young minds with future-ready coding and technology skills.
                 </p>

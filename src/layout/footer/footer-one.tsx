@@ -12,7 +12,7 @@ const FooterOne = () => {
           <div className="col-xl-4 col-md-3 footer-intro mb-30">
             <div className="logo">
               <NavLink to="/" className="d-none d-lg-inline-block">
-              <img src="/assets/images/logo/kodrWhite.png" alt="logo" style={{height:"8vh"}}/>
+              <img src="/assets/images/logo/teksLogoWhite.png" alt="logo" style={{height:"6vh"}}/>
             </NavLink>
             </div> 
             <p className="text-white lh-sm mb-35">Top-rated <span className="opacity-50"> Educational Platform <br/> for your success</span></p>
@@ -55,8 +55,9 @@ const FooterOne = () => {
                 <li><NavLink to="#">Cookies</NavLink></li>
                 <li><NavLink to="/contact">Contact Us</NavLink></li>
               </ul>
-              <div className="copyright me-xl-4 lg-mt-10 order-lg-first">
-                Copyright @{new Date().getFullYear()} Kodr.
+              <div className="copyright me-xl- lg-mt-10 order-lg-first me-2">
+                Copyright @{new Date().getFullYear()} TekSchool. <span>Powered by </span>
+                <span className="fw-bold">Kodr.</span>
               </div>
             </div>
           </div>

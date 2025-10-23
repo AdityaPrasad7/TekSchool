@@ -91,7 +91,7 @@ const TextFeatureEight = ({ style_2 = false }: { style_2?: boolean }) => {
             <div className="row">
               <div className="col-xl-5 col-lg-6 wow fadeInLeft">
                 <div className="title-one mt-20">
-                  <div className="upper-title">Stand-out with Kodr campus</div>
+                  <div className="upper-title">Stand-out with TekSchool campus</div>
                   <h2 className="color-deep">
                     Helping students achieve their goals.
                   </h2>

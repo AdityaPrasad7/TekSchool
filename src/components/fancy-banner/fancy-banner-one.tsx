@@ -20,7 +20,7 @@ const FancyBannerOne = () => {
           <div className="ps-xl-5 ps-md-4 pe-xxl-5 d-flex align-items-center justify-content-between">
             <div>
               <h3 className="fw-bold pt-4">5000+</h3>
-              <p className="text-md m0">students joined the Kodr community</p>
+              <p className="text-md m0">students joined the TekSchool community</p>
             </div>
             <img
               src="/assets/images/assets/screen_01.png"

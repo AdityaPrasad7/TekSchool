@@ -10,7 +10,7 @@ const BlockFeatureThree = () => {
             <div className="col-md-6 wow fadeInLeft">
               <div className="title-one mb-90 lg-mb-50">
                 {/* <h2>Our client Success Stories.</h2> */}
-                <h2>AI Kodr</h2>
+                <h2>AI TekSchool</h2>
               </div>
             </div>
           </div>

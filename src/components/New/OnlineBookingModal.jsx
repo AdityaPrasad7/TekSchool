@@ -5,7 +5,7 @@ import FailureModal from "./FailureModal";
 
 const OnlineBookingModal = ({ showModal, closeModal, courseName }) => {
 const steps = [
-  { title: "Web Kodr - Full Stack Web Development" },
+  { title: "Web TekSchool - Full Stack Web Development" },
   { title: "Artificial Intelligence & Machine Learning" },
   { title: "Junior Web Development" },
 ];

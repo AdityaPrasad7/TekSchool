@@ -26,7 +26,7 @@ const PrivacyPolicyPage = () => {
             <h2>1. Introduction</h2>
             <p>
               Your privacy is important to us. This Privacy Policy explains how
-              Kodr collects, uses, and protects your personal information.
+              TekSchool collects, uses, and protects your personal information.
             </p>
 
             <h2>2. Information We Collect</h2>
@@ -91,7 +91,7 @@ const PrivacyPolicyPage = () => {
             <h2>9. Contact Us</h2>
             <p>
               For privacy-related questions, contact us at{" "}
-              <a href="mailto:privacy@kodr.tech">privacy@kodr.tech</a>
+              <a href="mailto:privacy@kodr.tech">privacy@tekschool</a>
             </p>
           </div>
           <style>

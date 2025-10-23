@@ -42,7 +42,7 @@ const TextFeatureTwo = () => {
           <div className="col-lg-5 ms-auto">
             <p className="m0 text-md text-white md-pt-10">
               <strong>
-              Kodr equips students with cutting-edge {' '}
+              TekSchool equips students with cutting-edge {' '}
               </strong>
               technical skills through innovative learning, expert mentorship, and industry partnerships, preparing them to lead the tech world and drive real-world impact.
             </p>

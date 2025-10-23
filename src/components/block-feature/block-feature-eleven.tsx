@@ -34,28 +34,28 @@ const BlockFeatureEleven = () => {
   {
     id:15,
     icon:'/assets/img/icons/college.png',
-    title:'Kodr at college',
+    title:'TekSchool at college',
     desc:'Bridges the gap between academics & industry, preparing students for real-world tech careers.',
     page:'home-5'
   },
   {
     id:16,
     icon:'/assets/img/icons/school.png',
-    title:'Kodr at school',
+    title:'TekSchool at school',
     desc:'Nurtures young minds with foundational coding and tech skills for a bright future.',
     page:'home-5'
   },
     {
     id:15,
     icon:'/assets/img/icons/college.png',
-    title:'Kodr at college',
+    title:'TekSchool at college',
     desc:'Bridges the gap between academics & industry, preparing students for real-world tech careers.',
     page:'home-5'
   },
   {
     id:16,
     icon:'/assets/img/icons/school.png',
-    title:'Kodr at school',
+    title:'TekSchool at school',
     desc:'Nurtures young minds with foundational coding and tech skills for a bright future.',
     page:'home-5'
   },
@@ -66,7 +66,7 @@ const BlockFeatureEleven = () => {
         <div className="row gx-lg-5 align-items-center">
           <div className="col-lg-5 wow fadeInLeft">
             <div className="title-one">
-              <h2 className="color-deep">Kodr Campus</h2>
+              <h2 className="color-deep">TekSchool Campus</h2>
             </div>
             <p className="text-lg text-dark mt-30 md-mt-20 mb-45 md-mb-30">
               Helping students evolve from foundational learning to advanced innovation, bridging school and college education with real-world skills.

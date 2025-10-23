@@ -21,7 +21,7 @@ const FeedbackSix = () => {
           <div className="col-lg-8 m-auto">
             <div className="title-one text-center mb-40 lg-mb-40">
               <h2 className="color-deep">
-                Voices of Success: How Kodr Transforms Futures!
+                Voices of Success: How TekSchool Transforms Futures!
               </h2>
             </div>
           </div>

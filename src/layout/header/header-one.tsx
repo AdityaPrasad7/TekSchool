@@ -19,9 +19,9 @@ const HeaderOne = () => {
               <div className="logo order-lg-0">
                 <NavLink to="/" className="d-flex align-items-center">
                   <img
-                    src="/assets/images/logo/kodrBlack.png"
+                    src="/assets/images/logo/teksLogo.png"
                     alt="logo"
-                    style={{ height: "10vh" }}
+                    style={{ height: "6vh",marginTop:"1rem" }}
                   />
                 </NavLink>
               </div>

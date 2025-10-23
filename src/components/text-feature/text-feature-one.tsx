@@ -82,7 +82,7 @@ const TextFeatureOne = ({ style_2 = false }: { style_2?: boolean }) => {
                     <h2>5k+ <br /> Happy students.</h2>
                   </div>
                   <p className="text-lg mt-45 lg-mt-30 mb-35 lg-mb-30">
-                    At Kodr, we transform aspiring engineers into industry-ready professionals through immersive learning experiences. With years of expertise in offline courses, we are now expanding into online education and tailored coding curriculums for colleges and institutions.
+                    At TekSchool, we transform aspiring engineers into industry-ready professionals through immersive learning experiences. With years of expertise in offline courses, we are now expanding into online education and tailored coding curriculums for colleges and institutions.
                   </p>
                   <NavLink to="/contact" className="btn-three icon-link mt-15 md-mb-40">
                     <span>Request a Callback</span>
@@ -91,7 +91,7 @@ const TextFeatureOne = ({ style_2 = false }: { style_2?: boolean }) => {
                 </div>
                 <div className="col-lg-6 ms-auto wow fadeInRight">
                   <CardItem icon="/assets/images/icon/icon_10.svg" title="Our Mission" desc="We bridge academia and industry with job-ready programs, hands-on projects, and expert mentorship, ensuring students thrive in tech." />
-                  <CardItem icon="/assets/images/icon/icon_11.svg" title="Our company vision." desc="At Kodr, we believe education should be dynamic, relevant, and accessible, preparing students to excel and innovate. By fostering continuous learning, we shape the future of technology, one skilled professional at a time." />
+                  <CardItem icon="/assets/images/icon/icon_11.svg" title="Our company vision." desc="At TekSchool, we believe education should be dynamic, relevant, and accessible, preparing students to excel and innovate. By fostering continuous learning, we shape the future of technology, one skilled professional at a time." />
                 </div>
               </div>
               <img src="/assets/images/shape/shape_05.svg" alt="shape" className="lazy-img shapes shape_01"/>

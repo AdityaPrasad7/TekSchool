@@ -17,7 +17,7 @@ const BlockFeatureTwelve = () => {
                 Making expert coders at your campus.
               </h2>
               <h2 className="color-deep" style={{marginTop:"5vh"}}>
-                Kodr at college:
+                TekSchool at college:
               </h2>
             </div>
           </div>
@@ -32,7 +32,7 @@ const BlockFeatureTwelve = () => {
                       <img src="/assets/images/icon/icon_97.svg" alt="icon" className="lazy-img" />
                     </div>
                     <blockquote>
-                      Kodr at College – Bridging learning with real-world tech!
+                      TekSchool at College – Bridging learning with real-world tech!
                     </blockquote>
                   </div>
                 </div>
@@ -50,7 +50,7 @@ const BlockFeatureTwelve = () => {
             <div key="mission" className="col-lg-4 d-flex mt-40 md-mt-20">
               <div className="card-style-two bg-white vstack tran3s w-100">
                 <img src={mission} alt="icon" className="lazy-img icon2 me-auto"/>
-                <h4 className="fw-bold mt-50 mb-25">Kodr's Mission</h4>
+                <h4 className="fw-bold mt-50 mb-25">TekSchool's Mission</h4>
                 <p className="mb-20">
                   To empower college students with AI-based learning, real-world coding experience, and industry mentorship.
                 </p>
@@ -59,7 +59,7 @@ const BlockFeatureTwelve = () => {
             <div key="vision" className="col-lg-4 d-flex mt-40 md-mt-20">
               <div className="card-style-two bg-white vstack tran3s w-100">
                 <img src={vision} alt="icon" className="lazy-img icon2 me-auto"/>
-                <h4 className="fw-bold mt-50 mb-25">Kodr's Vision</h4>
+                <h4 className="fw-bold mt-50 mb-25">TekSchool's Vision</h4>
                 <p className="mb-20">
                   Bridging the gap between academia and industry by equipping students with advanced coding, AI, and technology skills, fostering innovation, and enhancing career readiness.
                 </p>

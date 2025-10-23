@@ -40,13 +40,13 @@ const WebKodrFirst = ({ style_2 = false }: { style_2?: boolean }) => {
             <div className="row align-items-center">
               <div className="col-xl-5 col-lg-6 wow fadeInLeft">
               <div className="title-one mb-40">
-                <h2>Web Kodr</h2>
+                <h2>Web TekSchool</h2>
                 <p className="text-lg pt-15 lg-pt-10">
-                  All about our Web Kodr program.
+                  All about our Web TekSchool program.
                 </p>
               </div>
                 <p className="text-lg mt-45 lg-mt-30 mb-35 lg-mb-20" style={{textAlign:"justify"}}>
-                  Web Kodr is Kodr's comprehensive Full-Stack Web Development program designed to equip students with the skills needed to build dynamic and responsive web applications.
+                  Web TekSchool is TekSchool's comprehensive Full-Stack Web Development program designed to equip students with the skills needed to build dynamic and responsive web applications.
                 </p>
                 <div className="d-inline-flex flex-wrap align-items-center">
                   <NavLink to="/about-us" className="btn-four mt-15 me-4">

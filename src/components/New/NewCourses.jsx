@@ -150,7 +150,7 @@ const NewCourse = () => {
               <div
                 className={`background ${activeIndex === 0 ? "active" : ""}`}
               ></div>
-              <span className="text">Web Kodr</span>
+              <span className="text">Web TekSchool</span>
               <div className="diagonal-divider"></div>
             </button>
             <button
@@ -160,7 +160,7 @@ const NewCourse = () => {
               <div
                 className={`background ${activeIndex === 1 ? "active" : ""}`}
               ></div>
-              <span className="text">AI Kodr</span>
+              <span className="text">AI TekSchool</span>
               <div className="diagonal-divider"></div>
             </button>
             <button
@@ -170,7 +170,7 @@ const NewCourse = () => {
               <div
                 className={`background ${activeIndex === 2 ? "active" : ""}`}
               ></div>
-              <span className="text">Junior Kodr</span>
+              <span className="text">Junior TekSchool</span>
             </button>
             <style>
               {`
@@ -553,7 +553,7 @@ const NewCourse = () => {
                     : activeIndex === 1
                     ? "Artificial Intelligence and Machine Learning"
                     : activeIndex === 2
-                    ? "Junior Kodr Web Development"
+                    ? "Junior TekSchool Web Development"
                     : ""}
                 </h3>
               </h3>

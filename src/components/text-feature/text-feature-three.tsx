@@ -14,7 +14,7 @@ const TextFeatureThree = ({cls,style_2}:{cls?:string;style_2?:boolean}) => {
               <h2>Learn from our industry experts</h2>
             </div>
             <p className="text-lg" style={{textAlign:"justify"}}>
-              Kodr, a leading EdTech platform, offers cutting-edge programs in AI, ML, Data Science, App Development, and Full-Stack Development. We bridge education and industry, equipping students with job-ready skills through hands-on training, expert mentorship, and globally recognized certifications. Our immersive curriculum is designed to meet the latest industry demands, ensuring students gain practical experience through real-world projects. 
+              TekSchool, a leading EdTech platform, offers cutting-edge programs in AI, ML, Data Science, App Development, and Full-Stack Development. We bridge education and industry, equipping students with job-ready skills through hands-on training, expert mentorship, and globally recognized certifications. Our immersive curriculum is designed to meet the latest industry demands, ensuring students gain practical experience through real-world projects. 
             </p>
             <div>
               <NavLink to="/about-us" className="btn-four mb-4">

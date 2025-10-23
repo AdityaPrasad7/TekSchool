@@ -2,9 +2,9 @@ const FancyBannerSeven = () => {
   return (
     <div className="fancy-banner-seven box-layout pt-100 lg-pt-80">
           <div className="title-one mb-20">
-            <h2>Web Kodr</h2>
+            <h2>Web TekSchool</h2>
             <p className="text-lg pt-5 lg-pt-10">
-              All about our Web Kodr program.
+              All about our Web TekSchool program.
             </p>
           </div>  
       <div className="bg-wrapper border-40 position-relative z-1 overflow-hidden pt-130 lg-pt-80 pb-130 lg-pb-80">
@@ -22,7 +22,7 @@ const FancyBannerSeven = () => {
           <div className="row align-items-center">
             <div className="col-md-6">
               <p className="text-white mb-4" style={{fontSize:"1.5rem",fontWeight:"bold"}}>
-                Web Kodr is Kodr's comprehensive Full-Stack Web Development program designed to equip students with the skills needed to build dynamic and responsive web applications.
+                Web TekSchool is TekSchool's comprehensive Full-Stack Web Development program designed to equip students with the skills needed to build dynamic and responsive web applications.
               </p>
             </div>
             <div className="col-xl-5 col-md-6 ms-auto">

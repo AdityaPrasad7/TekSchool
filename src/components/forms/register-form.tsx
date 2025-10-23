@@ -43,8 +43,8 @@ const RegisterForm = () => {
         <label>Program*</label>
         <select {...register("program")} className="form-select"
         style={{ fontSize: "1.2rem", padding: "10px", height: "50px",backgroundColor:"#F5F5F5" }}>
-          <option value="web-kodr">Web Kodr</option>
-          <option value="ai-kodr">AI Kodr</option>
+          <option value="web-kodr">Web TekSchool</option>
+          <option value="ai-kodr">AI TekSchool</option>
         </select>
         <ErrMsg msg={errors.program?.message as string} />
       </div>

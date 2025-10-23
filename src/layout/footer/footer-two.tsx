@@ -16,7 +16,7 @@ const FooterTwo = ({bg=true}:IProps) => {
             <div className="col-xl-3 col-lg-4 footer-intro mb-30">
               <div className="logo mb-35 md-mb-20">
                 <NavLink to="/">
-                  <img src="/assets/images/logo/kodrBlack.png" alt="logo"style={{height:"10vh"}}/>
+                  <img src="/assets/images/logo/teksLogo.png" alt="logo"style={{height:"6vh",marginTop:"1rem"}}/>
                 </NavLink>
               </div> 
               <p className="lh-sm mb-40 md-mb-20">
@@ -61,7 +61,13 @@ const FooterTwo = ({bg=true}:IProps) => {
               </ul>
             </div>
           </div>
-          <div className="copyright text-center">Copyright @{new Date().getFullYear()} Kodr.</div>
+          <div className="copyright text-center">
+            <div className="mb-2">Copyright @{new Date().getFullYear()} TekSchool.</div>
+            <div className="powered-by">
+              <span>Powered by </span>
+              <a href="#" className="text-decoration-none fw-bold" style={{color: '#007bff'}}>Kods</a>
+            </div>
+          </div>
         </div>
         <img src="/assets/images/shape/shape_06.svg" alt="shape" className="lazy-img shapes shape_01"/>
         <img src="/assets/images/shape/shape_06.svg" alt="shape" className="lazy-img shapes shape_02"/>

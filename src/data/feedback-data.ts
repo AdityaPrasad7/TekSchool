@@ -16,7 +16,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Aarav Sharma',
     location: 'Mumbai, India',
-    desc: 'Kodr provided me with the skills and confidence I needed to excel in my job. The hands-on approach made learning effective.',
+    desc: 'TekSchool provided me with the skills and confidence I needed to excel in my job. The hands-on approach made learning effective.',
     rating: 5
   },
   {
@@ -24,7 +24,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Sneha Patel',
     location: 'Delhi, India',
-    desc: 'The structured learning at Kodr helped me understand core concepts deeply, making me more prepared for job challenges.',
+    desc: 'The structured learning at TekSchool helped me understand core concepts deeply, making me more prepared for job challenges.',
     rating: 5
   },
   {
@@ -32,7 +32,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Rohan Gupta',
     location: 'Bangalore, India',
-    desc: 'Thanks to Kodr, I was able to work on real projects that helped me transition smoothly into my job.',
+    desc: 'Thanks to TekSchool, I was able to work on real projects that helped me transition smoothly into my job.',
     rating: 5
   },
   {
@@ -48,7 +48,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Vikram Menon',
     location: 'Chennai, India',
-    desc: 'Learning at Kodr was an enriching experience that helped me land a great job opportunity.',
+    desc: 'Learning at TekSchool was an enriching experience that helped me land a great job opportunity.',
     rating: 5
   },
   {
@@ -56,7 +56,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Priya Reddy',
     location: 'Pune, India',
-    desc: 'Kodr not only taught me technical skills but also prepared me for interviews and the workplace.',
+    desc: 'TekSchool not only taught me technical skills but also prepared me for interviews and the workplace.',
     rating: 5
   },
   {
@@ -64,7 +64,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Rahul Verma',
     location: 'Kolkata, India',
-    desc: 'The personalized mentorship at Kodr helped me feel more confident in my abilities at work.',
+    desc: 'The personalized mentorship at TekSchool helped me feel more confident in my abilities at work.',
     rating: 4
   },
   {
@@ -72,7 +72,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Meera Nair',
     location: 'Ahmedabad, India',
-    desc: 'Kodr provided an industry-relevant curriculum that made my job transition seamless.',
+    desc: 'TekSchool provided an industry-relevant curriculum that made my job transition seamless.',
     rating: 5
   },
   {
@@ -80,7 +80,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Aditya Joshi',
     location: 'Lucknow, India',
-    desc: 'The practical knowledge I gained at Kodr gave me an edge in my workplace.',
+    desc: 'The practical knowledge I gained at TekSchool gave me an edge in my workplace.',
     rating: 4
   },
   {
@@ -88,7 +88,7 @@ export const feed_back_two: ITestimonial[] = [
     user: '/assets/images/media/user_placeholder.png',
     name: 'Swati Desai',
     location: 'Jaipur, India',
-    desc: 'Kodr’s hands-on projects helped me develop skills that I use in my job every day.',
+    desc: 'TekSchool’s hands-on projects helped me develop skills that I use in my job every day.',
     rating: 5
   }
 ];
@@ -101,21 +101,21 @@ export const feedback_one = [
     user: "/assets/images/media/img_08.jpg",
     name: "Amit Sharma",
     location: "AI & ML Specialist",
-    desc: `"At Kodr, we don’t just teach—we shape careers. Our curriculum is designed to bridge the gap between industry needs and student capabilities."`
+    desc: `"At TekSchool, we don’t just teach—we shape careers. Our curriculum is designed to bridge the gap between industry needs and student capabilities."`
   },
   {
     id: 2,
     user: "/assets/images/media/img_08.jpg",
     name: "Priya Iyer",
     location: "Senior Software Engineer",
-    desc: `"Mentorship at Kodr is about more than just guidance; it’s about empowering students with the skills, confidence, and mindset to excel in the tech industry."`
+    desc: `"Mentorship at TekSchool is about more than just guidance; it’s about empowering students with the skills, confidence, and mindset to excel in the tech industry."`
   },
   {
     id: 3,
     user: "/assets/images/media/img_08.jpg",
     name: "Rahul Verma",
     location: "Full-Stack Developer",
-    desc: `"Kodr’s hands-on approach ensures that students gain practical experience, making them job-ready from day one."`
+    desc: `"TekSchool’s hands-on approach ensures that students gain practical experience, making them job-ready from day one."`
   },
   {
     id: 4,
@@ -129,7 +129,7 @@ export const feedback_one = [
     user: "/assets/images/media/img_08.jpg",
     name: "Vikram Patel",
     location: "Tech Mentor",
-    desc: `"Seeing our students transform into industry-ready professionals is what makes mentoring at Kodr so rewarding."`
+    desc: `"Seeing our students transform into industry-ready professionals is what makes mentoring at TekSchool so rewarding."`
   }
 ];
 
@@ -215,14 +215,14 @@ export const feedback_six: ITestimonial[] = [
   },
   {
     id: 2,
-    desc: "Kodr has opened doors to endless opportunities for our students, bridging the gap between theory and practical application.",
+    desc: "TekSchool has opened doors to endless opportunities for our students, bridging the gap between theory and practical application.",
     name: "Head of Academics",
     location: "Chennai, India",
     rating: 4.5
   },
   {
     id: 3,
-    desc: "Kodr’s project-based learning methodology has prepared our students for real-world software development challenges.",
+    desc: "TekSchool’s project-based learning methodology has prepared our students for real-world software development challenges.",
     name: "Training & Placement Officer",
     location: "Chennai, India",
     rating: 5

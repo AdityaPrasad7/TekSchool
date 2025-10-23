@@ -8,7 +8,7 @@ import { useEffect } from "react";
 // import Socials from "@/components/common/Socials";
 // import Socials from "../../../components/common/Socials";
 
-import logo from "../../../assets/img/OnlineCourse/kodrBlack.png";
+import logo from "../../../assets/img/OnlineCourse/teksLogo.png";
 
 export default function Footer() {
   useEffect(() => {
@@ -83,7 +83,8 @@ export default function Footer() {
           >
             <h5 className="fw-bold mt-2">ABOUT US</h5>
             <div className="fw-bold fs-5 animated-text">
-              <span className="line">At </span><span className="line">Kodr, </span>
+              <span className="line">At </span>
+              <span className="line">TekSchool, </span>
             </div>
             <p>
               We empower the next generation of tech professionals with hands-on
@@ -119,7 +120,7 @@ export default function Footer() {
           <div className="row justify-between items-center y-gap-20">
             <div className="col-auto">
               <div className="footer-footer__copyright d-flex items-center h-100">
-                © {new Date().getFullYear()} Kodr. All Right Reserved.
+                © {new Date().getFullYear()} TekSchool. All Right Reserved.
               </div>
             </div>
 

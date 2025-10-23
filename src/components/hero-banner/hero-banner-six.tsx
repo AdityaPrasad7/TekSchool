@@ -11,7 +11,7 @@ const HeroBannerSix = () => {
           <div className="col-md-6 wow fadeInLeft">
             <div className="pt-20 pb-50">
               <h1 className="hero-heading fw-bold">
-                Kodr at
+                TekSchool at
                 Campus
               </h1>
               <p className="text-lg pt-35 lg-pt-30 pb-35 lg-pb-20">
@@ -43,7 +43,7 @@ const HeroBannerSix = () => {
             <div className="partner-logo-one pt-60 md-pt-50">
               <p className="fw-500 text-dark mb-40">
                 <span className="text-decoration-underline">Join 30+</span>{" "}
-                schools/colleges who use Kodr at their campus{" "}
+                schools/colleges who use TekSchool at their campus{" "}
               </p>
               {/* <PartnersSliderOne /> */}
             </div>

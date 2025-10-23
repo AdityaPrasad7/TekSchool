@@ -15,14 +15,14 @@ const service_data:IService[] = [
   {
     id:1,
     icon:'/assets/images/icon/icon_23.svg',
-    title:'Web Kodr',
+    title:'Web TekSchool',
     desc:' Master Full-Stack Web Development with hands-on training in HTML, CSS, JavaScript, React, Node.js, and Cloud Deployment, equipping learners with job-ready skills for the tech industry.  ',
     page:'home'
   },
   {
     id:2,
     icon:'/assets/images/icon/icon_24.svg',
-    title:'AI Kodr',
+    title:'AI TekSchool',
     desc:' Dive into Artificial Intelligence & Machine Learning, learning Python, Deep Learning, Neural Networks, and AI-driven applications, preparing students for cutting-edge AI careers*.  ',
     page:'home'
   },
@@ -30,7 +30,7 @@ const service_data:IService[] = [
     id:3,
     icon:'/assets/images/icon/icon_26.svg',
     title:'Campus',
-    desc:'At Kodr, we partner with schools, colleges and universities to create AI-powered learning environments that equip students with industry-ready skills and increase their job placement opportunities.',
+    desc:'At TekSchool, we partner with schools, colleges and universities to create AI-powered learning environments that equip students with industry-ready skills and increase their job placement opportunities.',
     page:'home'
   },
   // home 2
@@ -110,21 +110,21 @@ const service_data:IService[] = [
   {
     id:15,
     icon:'/assets/img/icons/college.png',
-    title:'Kodr at college',
+    title:'TekSchool at college',
     desc:'Bridges the gap between academics & industry, preparing students for real-world tech careers.',
     page:'home-5'
   },
   {
     id:16,
     icon:'/assets/img/icons/school.png',
-    title:'Kodr at school',
+    title:'TekSchool at school',
     desc:'Nurtures young minds with foundational coding and tech skills for a bright future.',
     page:'home-5'
   },
   {
     id:17,
     icon:'/assets/images/icon/icon_95.svg',
-    title:'Kodr at college',
+    title:'TekSchool at college',
     desc:'Bridges the gap between academics and industry, preparing students for real-world tech careers.',
     page:'home-5'
   },

@@ -9,9 +9,9 @@ const SEOCom = ({ title }: IProps) => {
   return (
     <Helmet>
       <meta charSet="utf-8" />
-      <title>{title ? `${title} - Kodr` : 'Kodr - Give Wings to Your Career'}</title>
-      <meta name="description" content="Kodr - A Leading Education Platform for Learning and Growth" />
-      <meta name="keywords" content="Kodr, Education, Learning, Online Courses, E-Learning" />
+      <title>{title ? `${title} - TekSchool` : 'TekSchool - Give Wings to Your Career'}</title>
+      <meta name="description" content="TekSchool - A Leading Education Platform for Learning and Growth" />
+      <meta name="keywords" content="TekSchool, Education, Learning, Online Courses, E-Learning" />
       <meta name="robots" content="INDEX,FOLLOW" />
     </Helmet>
   );
